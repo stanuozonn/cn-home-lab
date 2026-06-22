@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JRS直播 · 持续关注 再访更稳</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f9fafc;
+      color: #1e293b;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      line-height: 1.7;
+      padding: 2.4rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .page {
+      max-width: 680px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    /* hero 区 */
+    .hero {
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 2rem;
+      margin-bottom: 2.4rem;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+      margin-bottom: 0.6rem;
+    }
+    .hero .sub {
+      font-size: 1rem;
+      color: #475569;
+      max-width: 520px;
+    }
+    /* 卡片 */
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 1.8rem 2rem;
+      margin-bottom: 1.8rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.02), 0 4px 12px rgba(0,0,0,0.02);
+      transition: box-shadow 0.2s ease;
+    }
+    .card:hover {
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04), 0 6px 18px rgba(0,0,0,0.03);
+    }
+    .card h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #0f172a;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.01em;
+    }
+    .card p, .card li {
+      font-size: 0.96rem;
+      color: #334155;
+    }
+    .card ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .card ul li {
+      position: relative;
+      padding-left: 1.3rem;
+      margin-bottom: 0.45rem;
+    }
+    .card ul li::before {
+      content: "·";
+      position: absolute;
+      left: 0.2rem;
+      color: #64748b;
+      font-weight: 600;
+    }
+    .detail-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.6rem;
+      margin-top: 0.6rem;
+    }
+    .detail-item {
+      display: flex;
+      align-items: baseline;
+      gap: 0.25rem;
+      font-size: 0.92rem;
+      color: #334155;
+    }
+    .detail-item span:first-child {
+      font-weight: 500;
+      color: #0f172a;
+    }
+    .tag {
+      display: inline-block;
+      background: #eef2f6;
+      color: #1e293b;
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.15rem 0.6rem;
+      border-radius: 30px;
+      margin-right: 0.3rem;
+      letter-spacing: 0.01em;
+    }
+    .faq-item {
+      border-bottom: 1px solid #eef2f6;
+      padding: 1rem 0;
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .faq-item .q {
+      font-weight: 600;
+      color: #0f172a;
+      font-size: 0.96rem;
+      margin-bottom: 0.25rem;
+    }
+    .faq-item .a {
+      color: #475569;
+      font-size: 0.93rem;
+    }
+    .hr-light {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 1.4rem 0 1.8rem;
+    }
+    .note-box {
+      background: #f1f5f9;
+      border-left: 4px solid #94a3b8;
+      padding: 1rem 1.4rem;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      color: #1e293b;
+      margin-top: 1.5rem;
+    }
+    .inline-link {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s;
+    }
+    .inline-link:hover {
+      border-bottom-color: #2563eb;
+    }
+    .footer-note {
+      margin-top: 2.6rem;
+      font-size: 0.82rem;
+      color: #64748b;
+      text-align: center;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 1.6rem;
+    }
+    @media (max-width: 500px) {
+      body { padding: 1.4rem 1rem; }
+      .hero h1 { font-size: 1.8rem; }
+      .card { padding: 1.4rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- hero -->
+  <div class="hero">
+    <h1>再次遇见 · 从容关注</h1>
+    <div class="sub">
+      整理一份关于 <a href="https://cn-home-jrs.com" class="inline-link">JRS直播</a> 的简述，方便你每次回看、收藏或推荐给需要的人。
+    </div>
+  </div>
+
+  <!-- 摘要卡片 -->
+  <div class="card">
+    <h2>它是什么</h2>
+    <p>
+      <a href="https://cn-home-jrs.com" class="inline-link">JRS直播</a> 是一个以体育赛事直播聚合为主要场景的站点。界面直接、内容更新快，覆盖了足球、篮球、网球、电竞等多种比赛。对于想快速找到直播源、关注实时比分的用户来说，是一个常被收藏的选择。
+    </p>
+    <div class="detail-list">
+      <div class="detail-item"><span>覆盖</span> 足球 / 篮球 / 网球 / 电竞</div>
+      <div class="detail-item"><span>形式</span> 直播 + 比分 + 回放</div>
+      <div class="detail-item"><span>访问</span> web 端直接使用</div>
+    </div>
+  </div>
+
+  <!-- 亮点 -->
+  <div class="card">
+    <h2>几个值得留意的特点</h2>
+    <ul>
+      <li>页面结构轻量，加载速度较快，适合移动端和低带宽环境。</li>
+      <li>比赛列表按时间排列，热门赛事会置顶，便于快速定位。</li>
+      <li>多数直播源无需注册即可观看，降低了使用门槛。</li>
+      <li>支持多线路切换，当一条源不稳定时可尝试其他线路。</li>
+    </ul>
+    <div style="margin-top: 0.8rem;">
+      <span class="tag">多线路</span>
+      <span class="tag">全平台</span>
+      <span class="tag">无注册</span>
+    </div>
+  </div>
+
+  <!-- 使用建议 / 场景 -->
+  <div class="card">
+    <h2>如何更顺畅地使用</h2>
+    <p>
+      如果你打算把 <a href="https://cn-home-jrs.com" class="inline-link">JRS直播</a> 作为日常关注体育直播的途径，这里有几点整理：
+    </p>
+    <ul>
+      <li><strong>收藏到浏览器书签</strong> — 直接收藏首页，下次从书签栏一键打开，省去搜索时间。</li>
+      <li><strong>关注赛事时间</strong> — 页面通常会在开赛前 10–30 分钟更新直播入口，提前一点刷新即可。</li>
+      <li><strong>多准备一个线路</strong> — 如果默认画面卡顿，尝试切换线路二或三，往往能改善。</li>
+      <li><strong>配合广告拦截使用</strong> — 部分页面会包含少量广告，开启广告拦截可以提升浏览体验。</li>
+    </ul>
+  </div>
+
+  <!-- FAQ 摘要 -->
+  <div class="card">
+    <h2>常见问题 · 简短说明</h2>
+    <div class="faq-item">
+      <div class="q">需要下载 App 吗？</div>
+      <div class="a">不需要。直接在浏览器里打开 <a href="https://cn-home-jrs.com" class="inline-link">JRS直播</a> 即可观看，也支持添加到主屏幕（PWA 风格）。</div>
+    </div>
+    <div class="faq-item">
+      <div class="q">为什么有时候打不开？</div>
+      <div class="a">可能是临时网络波动或源维护。可以稍后重试，或者换一个浏览器 / 网络环境。</div>
+    </div>
+    <div class="faq-item">
+      <div class="q">直播画质怎么样？</div>
+      <div class="a">画质取决于源，多数比赛提供 720p 或 1080p，也有自适应选项。网络好时体验更佳。</div>
+    </div>
+  </div>
+
+  <!-- 可信但克制的说明 -->
+  <div class="note-box">
+    <strong>一点说明</strong> · 这个页面只是对 <a href="https://cn-home-jrs.com" class="inline-link">JRS直播</a> 的介绍整理。网站本身由第三方运营，所有直播内容及版权归原权利人所有。使用时请留意当地相关法规，理性选择。这里不提供任何破解、盗版或诱导行为，信息仅供参考。
+  </div>
+
+  <!-- 底部 -->
+  <div class="footer-note">
+    整理自经常使用的经验 · 页面内容仅供个人参考<br>
+    <span style="opacity:0.7;">——</span>
+  </div>
+
+</div>
+</body>
+</html>
